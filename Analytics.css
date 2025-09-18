@@ -1,0 +1,10 @@
+/* Analytics chart bar heights */
+.chart-bar-likes {
+  height: var(--likes-height, 40px);
+}
+.chart-bar-comments {
+  height: var(--comments-height, 40px);
+}
+.chart-bar-shares {
+  height: var(--shares-height, 40px);
+}

@@ -1,0 +1,7 @@
+/* OnboardingSurvey.css */
+.progress-bar {
+  transition: width 0.3s ease;
+  height: 0.5rem;
+  border-radius: 9999px;
+  background: linear-gradient(to right, #3b82f6, #8b5cf6);
+}
